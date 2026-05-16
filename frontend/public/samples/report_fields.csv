@@ -1,0 +1,8 @@
+field,value
+Title,Monthly Operations Report
+Report Date,2026-04-28
+Author,Operations Analytics Team
+Organization,Document Intelligence Lab
+Executive Summary,Operations remained stable with lower manual review time.
+Key Findings,"Cycle time improved, Review backlog decreased, Error rate remained below target"
+Recommendations,"Increase OCR monitoring, Add weekly schema validation audit"

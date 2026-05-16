@@ -1,0 +1,14 @@
+Acme Cloud Services LLC
+Invoice Number: INV-2026-0042
+Date: 2026-04-18
+Due Date: 2026-05-18
+Bill To: Vin Analytics Pvt Ltd
+
+Description                 Qty   Unit Price   Amount
+LLM document processing      10      120.00    1200.00
+Validation pipeline setup     1      300.00     300.00
+
+Subtotal: 1500.00
+Tax: 270.00
+Total: 1770.00
+Payment Terms: Net 30

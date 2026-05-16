@@ -1,0 +1,8 @@
+{
+  "title": "Generic Intake Record",
+  "summary": "A neutral key-value document used to test generic extraction behavior.",
+  "owner": "Data Platform",
+  "status": "Open",
+  "date": "2026-04-29",
+  "priority": "Low"
+}

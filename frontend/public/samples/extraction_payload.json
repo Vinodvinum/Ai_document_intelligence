@@ -1,0 +1,11 @@
+{
+  "Invoice Number": "INV-JSON-2026-011",
+  "Invoice Date": "2026-04-25",
+  "Due Date": "2026-05-25",
+  "Vendor Name": "JSON Systems LLC",
+  "Customer Name": "AI Document Intelligence Demo",
+  "Subtotal": 420.0,
+  "Tax": 75.6,
+  "Total Amount": 495.6,
+  "Payment Terms": "Due on receipt"
+}

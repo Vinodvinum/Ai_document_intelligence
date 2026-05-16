@@ -1,0 +1,10 @@
+Project Brief
+
+Owner: AI Document Intelligence Lab
+Date: 2026-04-29
+Status: Draft
+
+Summary: This generic document describes a small internal automation project for extracting structured data from mixed document formats.
+
+Priority: High
+Department: Data Platform

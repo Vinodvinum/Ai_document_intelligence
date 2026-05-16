@@ -1,0 +1,9 @@
+{
+  "title": "Vendor Performance Report",
+  "report_date": "2026-04-27",
+  "author": "Procurement Analytics",
+  "organization": "Document Intelligence Lab",
+  "executive_summary": "Vendor performance improved across turnaround time and invoice accuracy.",
+  "key_findings": ["Invoice exceptions decreased by 14 percent", "Two vendors exceeded SLA thresholds"],
+  "recommendations": ["Review high-volume vendors weekly", "Automate duplicate invoice checks"]
+}

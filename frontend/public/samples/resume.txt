@@ -1,0 +1,16 @@
+Priya Raman
+priya.raman@example.com
++91 98765 43210
+Bengaluru, India
+
+Skills: Python, FastAPI, LangChain, SQL, Streamlit, OCR, Pydantic
+
+Work Experience
+Senior ML Engineer, Northstar AI, 2022 - Present
+- Built document intelligence systems for invoices and reports.
+- Designed LLM validation pipelines and observability dashboards.
+
+Education
+M.Tech in Computer Science, IISc, 2021
+
+5 years of experience in applied AI systems.

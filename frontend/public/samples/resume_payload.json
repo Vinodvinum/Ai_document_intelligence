@@ -1,0 +1,8 @@
+{
+  "full_name": "Meera Iyer",
+  "email": "meera.iyer@example.com",
+  "phone": "+91 92345 67890",
+  "location": "Chennai, India",
+  "skills": ["Python", "SQL", "Pandas", "Power BI", "Streamlit", "Machine Learning"],
+  "years_experience": 5
+}

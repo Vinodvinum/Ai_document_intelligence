@@ -1,0 +1,15 @@
+Quarterly Risk Assessment Report
+Date: 2026-04-20
+Author: Operations Analytics Team
+
+Executive Summary:
+The quarter showed stable operational performance with elevated vendor concentration risk in two regions.
+
+Key Findings
+- Invoice processing accuracy improved by 12 percent.
+- Vendor onboarding delays increased in March.
+- Manual exception handling remains the largest cycle-time driver.
+
+Recommendations
+- Add automated validation checks for high-value invoices.
+- Create weekly monitoring for vendor concentration.
